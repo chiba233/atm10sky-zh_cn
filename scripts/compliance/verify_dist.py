@@ -3,21 +3,14 @@
 # atm10sky-zh_cn — All the Mods 10 to the Sky 简体中文汉化补丁
 # Copyright (C) 2026 星野夢華 (Hoshino Yumeka)
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""打完包之后，拆开 zip 逐项核内容——**发版前的最后一道闸**。
+"""打包后解开 zip 逐项清点内容，是发版前的最后一项检查。
 
-## 为什么必须有
-
-汉化产物已经不入 git，改由构建时生成。这带来一个新的失败模式：
-生成器悄悄少产出了、或者压根没跑，打出来的包**结构完整但里面没有汉化**，
-上传、发版、玩家下载，一路没有任何东西报错。
-
-`build_dist.sh` 开头那道守卫只查「文件在不在」。**在 ≠ 对**：
-一个 0 字节的 lang 文件、一张纯透明的横幅、一个只剩 3 条键的资源包，
-都能通过存在性检查。所以这里查的是**量**：每一项都对着实测值设了下限，
-少于下限就说明这一环生成失败了。
+汉化产物在构建时生成，生成器少产出或没运行时，打出的包结构完整但没有汉化，上传、发版都不会报错。
+`build_dist.sh` 开头只查文件是否存在，0 字节的 lang、全透明的横幅、只剩 3 条键的资源包都能通过。
+所以这里查数量：每一项都按实测值设下限，低于下限说明这一环生成失败。
 
 下限取 `versions/<整合包版本>/generated_baseline.txt` 里的实测值 × 0.95（向上取整），
-取不到基线就红。
+取不到基线就失败。
 
 用法:
     python3 scripts/verify_dist.py dist/atm10sky-zh_cn-client-r12-sky2.0.4.zip
@@ -38,19 +31,19 @@ import toolchain
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 
-# 每一项的下限都从**该整合包版本的实测基线**算出来，不写死在这里。
+# 每一项的下限都从该整合包版本的实测基线算出，不写死在这里。
 #
 # 基线放在 versions/<整合包版本>/generated_baseline.txt，与包版本绑定：
-# 包版本一旦定下，jar 集合就是冻结的，CI 每次重建量到的是同一组数。
-# 所以余量不是留给上游漂移的，是留给我们自己 src/ 的小幅增删——
-# 加译文只会让数字变大；改掉一两个错键会让它掉一点点，那不该红。
+# 包版本定下后 jar 集合不变，CI 每次重建量到的是同一组数。
+# 所以余量留给本包 src/ 的小幅增删，不是留给上游变动：
+# 加译文只会让数字变大，改掉一两个错键会让它少一点，不应失败。
 #
-# 余量 5% 拿历史上真拦住过的一次校过：97 个书本文件被当成「上游死重」剔掉
-# （其中 27 篇 Ars Nouveau 图鉴页、12 篇 Just Dire Things 页是实打实的译文），
-# 1269 掉到 1172；按 5% 余量下限是 1206，照样红。**余量不许为了让 CI 变绿而放大**：
+# 余量 5% 按一次实际拦下的事故校准：97 个书本文件被误删
+# （其中有 27 篇 Ars Nouveau 图鉴页、12 篇 Just Dire Things 页），
+# 1269 降到 1172，按 5% 余量下限是 1206，同样失败。余量不许为了让 CI 通过而放大：
 # 数字掉下去，先查是不是删错了东西。
 #
-# 取整一律向上：主菜单按钮 14 张，14 × 0.95 向下取整是 13，少生成一张也能过。
+# 一律向上取整：主菜单按钮 14 张，14 × 0.95 向下取整是 13，少生成一张也能通过。
 MARGIN = 0.95
 BASELINE_KEYS = {
     'client': ('lang_files', 'lang_keys', 'banners', 'kubejs_banners', 'buttons',
@@ -142,21 +135,17 @@ def check(path):
         if mc and ('汉化包-%s.zip' % mc.group(1)) not in pname:
             bad.append('资源包文件名 %r 与 atm%s 对不上' % (pname, mc.group(1)))
 
-    # 说明文档必须在包里，而且必须叫这个名字。大部分人是从别处拿到 zip 的，
-    # 不会去 GitHub 看 README——文件名就是唯一能提醒他们的地方。改名要是哪天
-    # 悄悄没了（比如有人把 cp 那行改回去），这里当场红。
+    # 说明文档必须在包里，并且叫这个名字：多数人从别处拿到 zip，不会去看 GitHub 上的 README。
     README = '请安装前务必看我.md'
     if README not in [n.rsplit('/', 1)[-1] for n in names]:
-        bad.append('包里没有「%s」——从别处拿到 zip 的人就没有任何说明了' % README)
+        bad.append('包里没有「%s」，从别处拿到 zip 的玩家看不到说明' % README)
 
-    # 占位符必须已被打包脚本填掉。查**包里全部文本文件**，不只是安装器——
-    # 只查 install.sh/ps1 不够：SERVER.md 里那句「适用于 ATM10 Sky x.y 专用服务器」
-    # 同样带版本号，漏掉它就会在别的整合包版本的包里印错版本。
+    # 占位符必须已被打包脚本填掉。查包里全部文本文件，不只查安装器：SERVER.md 里的
+    # 「适用于 ATM10 Sky x.y 专用服务器」同样带版本号，漏掉就会在别的整合包版本的包里印错版本。
     TEXT = ('.sh', '.ps1', '.bat', '.md', '.txt', '.json', '.snbt', '.js', '.mcmeta', '.url')
-    # 这几份项目文档是**原样**分发的，不是模板；它们正文里会提到占位符本身
-    # （CHANGELOG 就在讲这套机制），不能拿它们当漏填。
-    # 注意「请安装前务必看我.md」**不在**这个名单里：客户端那份是 README 原样拷的
-    # （里面没有占位符），而服务端那份是 SERVER.md 套上版本号生成的，必须继续查。
+    # 这几份项目文档原样分发，正文会提到占位符本身（CHANGELOG 讲到这套机制），不算漏填。
+    # 「请安装前务必看我.md」不在名单里：客户端那份是 README 原样复制（没有占位符），
+    # 服务端那份由 SERVER.md 填入版本号生成，必须检查。
     VERBATIM = ('CHANGELOG.md', 'CONTRIBUTING.md', 'LICENSE', '致谢与技术说明.md')
     for n in names:
         if not n.endswith(TEXT) or n.rsplit('/', 1)[-1] in VERBATIM:
@@ -172,16 +161,15 @@ def check(path):
     for k, lo in lims.items():
         v = got.get(k, 0)
         if v < lo:
-            bad.append('%s 只有 %d，低于下限 %d（实测基线 × %.2f）—— 这一环多半没生成'
+            bad.append('%s 只有 %d，低于下限 %d（实测基线 × %.2f），这一环多半没有生成'
                        % (k, v, lo, MARGIN))
     return bad, got, is_client
 
 
 def zip_digest(path):
-    """zip 内容的确定性指纹：只吃「路径 + 文件内容」。
+    """zip 内容的确定性指纹，只计入路径与文件内容。
 
-    不能直接 sha256 整个 zip 文件——zip 头里有时间戳和压缩器版本，同样的内容
-    换个时刻打包就是另一个哈希。要比的是内容，不是容器。
+    zip 头里有时间戳和压缩器版本，同样的内容换个时间打包就是另一个哈希，所以不对整个 zip 取 sha256。
     """
     h = hashlib.sha256()
     with zipfile.ZipFile(path) as z:
@@ -195,15 +183,13 @@ def zip_digest(path):
 def check_reproducible(paths):
     """标准工具链下，产物内容指纹必须与仓库记录的一致。
 
-    以前这里只能「比像素不能比 sha256」——因为工具链没钉住，换台机器 PNG 字节就变。
-    现在 src/toolchain.lock.json 把镜像、Pillow、字体都钉住了，字节重新可比。
-    **但只在标准环境里比**：别的环境照样能构建，只是这一节跳过并明说跳过了，
-    绝不假装比过了。
+    src/toolchain.lock.json 固定了镜像、Pillow 与字体，产物字节可以比对。只在标准环境里比对，
+    其他环境也能构建，只是跳过这一节并说明已跳过。
     """
     ok, _env, diff, _missing = toolchain.status()
     print('\n工具链: %s' % toolchain.stamp())
     if not ok:
-        print('ℹ️ 不是标准构建环境，跳过产物字节比对（%s）' % '；'.join(diff[:2]))
+        print('ℹ️ 不是标准构建环境，跳过产物字节比对（%s）' % ' / '.join(diff[:2]))
         return []
     # 这里算错一层就会**静悄悄地永远比不到东西**：路径不存在 → have 是空表 →
     # 每个包都走「还没记录」那条分支，打印一行 ℹ️ 就过，看上去和「记录相符」
@@ -250,7 +236,7 @@ def main(paths):
     for b in repro:
         print('  ❌ ', b)
     if fail or repro:
-        sys.exit('\n❌ %d 个包没通过内容核验——**不要发布**' % (fail + len(repro)))
+        sys.exit('\n❌ %d 个包没通过内容核验，不要发布' % (fail + len(repro)))
     print('\n全部通过内容核验')
 
 
