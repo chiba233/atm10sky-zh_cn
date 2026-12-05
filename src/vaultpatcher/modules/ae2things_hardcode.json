@@ -1,0 +1,20 @@
+[
+  {
+    "name": "ae2things_hardcode_zh_cn",
+    "authors": "Hoshino Yumeka",
+    "dynamic": false,
+    "i18n": false,
+    "_说明": "ME 深度物品存储磁盘驱动器的物品提示。这句在 DISKDrive.appendHoverText 里直接 Component.literal，没有翻译键。物品提示只在客户端生成，服务端包不带这个模块。"
+  },
+  {
+    "target_class": [
+      "io.github.projectet.ae2things.item.DISKDrive"
+    ],
+    "pairs": [
+      {
+        "key": "Deep Item Storage disK - Storage for dummies",
+        "value": "深度物品存储磁盘 - 傻瓜式存储"
+      }
+    ]
+  }
+]

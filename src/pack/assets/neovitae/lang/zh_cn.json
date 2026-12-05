@@ -419,5 +419,10 @@
   "jei.neovitae.effect.ender_sever.desc": "阻止阵列 16 格内的末影人、潜影贝等生物传送",
   "jei.neovitae.effect.ender_sever.name": "末影切断阵列",
   "jei.neovitae.recipe.dungeon_stone_spread": "地城石蔓延",
-  "tooltip.neovitae.array_effect.ender_sever": "阻止 16 格内的末影人、潜影贝等生物传送。"
+  "tooltip.neovitae.array_effect.ender_sever": "阻止 16 格内的末影人、潜影贝等生物传送。",
+  "book.neovitae.guide.dungeons.tau_fruit.saturated_tau_ritual.text": "田地不一定要用血肉来喂养。在含有至少10点[#](4A0080)虚无灵质[#]()的区块里，把血命果种在[#](8B0000)促长仪式[#]()的范围内，石阵就会亲自供养每一株藤蔓。\\\n\\\n每个生长阶段消耗[#](8B0000)100 EV[#]()和[#](8B0000)0.5虚无灵质[#]()，以这种方式供养的植株都会结出[#](8B0000)饱满血命果[#]()。已经完全长成的藤蔓保持原样。",
+  "book.neovitae.guide.dungeons.tau_fruit.saturated_tau_ritual.title": "供养藤蔓",
+  "ritual.neovitae.deus_green_grove.spiritus.nihilum": "虚无灵质：供养范围内的血命果，上方没有生物站立也能结出饱满血命果，每个生长阶段消耗100 EV和0.5虚无灵质。",
+  "ritual.neovitae.deus_magnetism.terrain": "地形：在仪式配置杖中选择，无需灵质。回填会用周围的石头填满每一个挖空的格子，留洞则保持空缺，除岩还会摧毁范围内的石头、圆石、下界岩等各类填充石材，每次刷新最多120个方块，每方块10 EV。",
+  "ritual.neovitae.green_grove.spiritus.nihilum": "虚无灵质：供养范围内的血命果，上方没有生物站立也能结出饱满血命果，每个生长阶段消耗100 EV和0.5虚无灵质。"
 }

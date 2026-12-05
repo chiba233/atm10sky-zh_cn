@@ -482,7 +482,7 @@
   "item.herbsandharvest.blueberry_cheesecake_slice": "蓝莓芝士蛋糕切片",
   "item.herbsandharvest.blueberry_muffin": "蓝莓松饼",
   "item.herbsandharvest.blueberry_pie": "蓝莓派",
-  "item.herbsandharvest.blueberry_pie_slice": "车厘子派切片",
+  "item.herbsandharvest.blueberry_pie_slice": "蓝莓派切片",
   "item.herbsandharvest.blueberry_seeds": "蓝莓种子",
   "item.herbsandharvest.board": "木板",
   "item.herbsandharvest.bread_slice": "面包片",
@@ -969,5 +969,6 @@
   "tooltip.item.spice_jar.contents": "包含：",
   "block.herbsandharvest.cinnamon_tree_bottom": "肉桂树（下段）",
   "block.herbsandharvest.cinnamon_tree_top": "肉桂树（上段）",
-  "block.herbsandharvest.pot": "汤锅"
+  "block.herbsandharvest.pot": "汤锅",
+  "herbsandharvest.configuration.show_nutrition_tooltips": "在物品提示中显示营养信息"
 }

@@ -1,0 +1,17 @@
+{
+ "_why": "该版专属的资源包差异。lang 单键与 files 整页覆盖都必须写 why，见 scripts/gen_pack_overrides.py。",
+ "_recorded": "2026-12-05",
+ "files": {
+  "books-2.0.7": {
+   "why": "本版升级 Modern Industrialization 2.5.14 与 Oracle Index 1.4.1。大型蒸汽锅炉、原油处理两页与 Oracle Index 的 developer/setup、search、user_guide 三页英文与 2.3.1 钉的 2.5.11、1.4.0 逐字节相同，所以沿用 books-2.0.7。"
+  }
+ },
+ "lang": {
+  "excessive_utilities": {
+   "tooltip.excessive_utilities.magical_snow_globe_instructions": {
+    "value": "要激活这个雪景球，需要把它带到以下全部%d个维度：",
+    "why": "本版整合包的 kubejs/assets/excessive_utilities/lang/en_us.json 与 server_scripts 里的 magical_snow_globe.js 都与 2.3.1 逐字节相同：原文仍是 To activate this globe, take it to all %d of the following dimensions:，雪景球仍要去齐主世界、下界、末地三个维度。Excessive Utilities 1.12.0 自带中文仍是「任意%d种生物群系」，发到本版会说错激活条件。"
+   }
+  }
+ }
+}

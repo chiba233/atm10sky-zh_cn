@@ -92,7 +92,7 @@
   "message.rftoolsutility.redstone_information.gold": "在红石信号发信器或接收器上右击，将该频道添加到该模块。",
   "message.rftoolsutility.redstone_information.channels": "频道：",
   "message.rftoolsutility.redstone_receiver.header": "红石信号接收器可以远程获取红石信号（从红石信号发信器或按钮模块获取）。",
-  "message.rftoolsutility.redstone_receiver.gold": "右击物质传输器或其他红石信号接收器进行链接",
+  "message.rftoolsutility.redstone_receiver.gold": "右击红石信号发信器或其他红石信号接收器进行链接",
   "message.rftoolsutility.redstone_receiver.channel": "频道：",
   "message.rftoolsutility.redstone_transmitter.header": "红石信号发信器接受红石信号，并将其以无线方式发送给链接的红石信号接收器",
   "message.rftoolsutility.redstone_transmitter.gold": "放置即可创建一个频道，或者在接收器/发信器上右击以使用该频道。",
@@ -242,5 +242,6 @@
   "message.rftoolsutility.tank.header": "一个支持过滤的储罐",
   "message.rftoolsutility.tank.contents": "存储：",
   "item.rftoolsutility.teleport_probe": "传送探测器",
-  "block.rftoolsutility.screen_hitblock": "屏幕碰撞块"
+  "block.rftoolsutility.screen_hitblock": "屏幕碰撞块",
+  "gui.rftoolsutility.spawner.no_recipe": "无配方"
 }

@@ -1,0 +1,22 @@
+# ATM10 Sky 2.5.0 的生成物实测基线。
+# Build run 47535726381，commit bdf8d2c。
+# 生成物实测：books=1252 banners=158 buttons=20
+books   = 1252
+banners = 158
+buttons = 20
+# 客户端实测：banners=158 book_files=1063 buttons=20 gui_files=24
+# kubejs_banners=158 lang_files=312 lang_keys=127541 quest_delta=185 vp_modules=121
+# 服务端实测：quest_delta=185 vp_modules=9
+# lang_files 比 2.3.1 入库的基线多 5 个：envirocore、envirotech、valkyrielib、keybindbundles、
+# euphoria_patcher 是本版新建的语言文件。lang_keys 多出的 1050 条是本版补译的模组文本。
+client_lang_files     =    312
+client_lang_keys      = 127541
+client_banners        =    158
+client_kubejs_banners =    158
+client_buttons        =     20
+client_vp_modules     =    121
+client_quest_delta    =    185
+client_gui_files      =     24
+client_book_files     =   1063
+server_vp_modules     =      9
+server_quest_delta    =    185

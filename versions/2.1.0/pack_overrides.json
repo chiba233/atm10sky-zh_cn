@@ -4,6 +4,9 @@
  "files": {
   "books-2.0.7": {
    "why": "本版的 Modern Industrialization 2.5.9 与 Oracle Index 1.4.0 与 2.0.7 是同一份 jar，五页英文相同，所以沿用 books-2.0.7。2.0.6 及以前仍须保留旧正文。"
+  },
+  "books-2.3.1": {
+   "why": "本版的 RFTools 建筑 7.0.7、XNet 7.0.7、铁路重生 1.2.11 里，RFTools 手册的建造机偏移、塑形卡片、护盾、路由器、线缆、连接器、无线路由器七页与铁路重生手册的高速轨道页英文都与 2.3.1 逐字节相同。2.5.0 的 RFTools 建筑 7.0.11、XNet 7.0.9、铁路重生 1.2.18 改写了这八页，导览书按 2.5.0 生成，发到本版会描述本版没有的内容。这一层是按本版英文生成的中文页。"
   }
  },
  "lang": {
@@ -55,6 +58,74 @@
    "key.logisticsnetworks.wrench_colors": {
     "value": "编辑扳手配色",
     "why": "本版的物流网络 1.16.4 里原文是 Edit Wrench Colors，扳手只能改配色。2.2.0 的 1.17.2 改成 Wrench Settings，公共译文按 2.2.0 写。"
+   },
+   "gui.logisticsnetworks.computer.lnet_invalid_file": {
+    "value": ".lnet 文件无效",
+    "why": "本版的物流网络 1.16.4 里原文是 Invalid .lnet file。2.5.0 的 1.18.1 改成 Invalid .lnet: %s，公共译文按 2.5.0 写，新版多了一个 %s 参数，发到本版会因参数不足显示成未替换的模板。"
+   },
+   "gui.logisticsnetworks.node.filter.unfilterable": {
+    "value": "这种频道类型无法过滤",
+    "why": "本版的物流网络 1.16.4 里原文是 This channel type can't be filtered。2.5.0 的 1.18.1 改成 Energy and Source can't be filtered，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
+   }
+  },
+  "fancymenu": {
+   "fancymenu.editor.shortcuts.cut": {
+    "value": "Ctrl + U",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 Ctrl + U。2.5.0 的 3.11.0 改成 Ctrl + X，公共译文按 2.5.0 写，发到本版会显示错误的剪切快捷键。"
+   },
+   "fancymenu.placeholders.error.text_too_long": {
+    "value": "§c§l错误：§r文本太长，无法解析占位符！最长 17,000 个字符！",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 §c§lERROR: §rText too long to parse placeholders! 17,000 characters at max!。2.5.0 的 3.11.0 改成 §c§lERROR: §rThis text is too long to replace its placeholders! It can have up to %s characters.，公共译文按 2.5.0 写，新版多了一个 %s 参数，发到本版会因参数不足显示成未替换的模板。"
+   },
+   "fancymenu.decoration_overlays.rain.puddles.desc": {
+    "value": "雨滴击中表面时是否会出现水坑。",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 If puddles should appear when raindrops hit surfaces.。2.5.0 的 3.11.0 改成 If elements and the bottom of the screen should get a thin wet film that ripples where raindrops hit it.，公共译文按 2.5.0 写，发到本版会描述本版没有的水膜效果。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_start.desc": {
+    "value": "第一个树叶颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 The first leaf color, as HEX color, starting with #.。2.5.0 的 3.11.0 改成 The start color of the Custom Range, as HEX color, starting with #.，公共译文按 2.5.0 写，本版没有「自定义范围」这个配色方式，发到本版会描述本版没有的选项。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_end.desc": {
+    "value": "第二个树叶颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 The second leaf color, as HEX color, starting with #.。2.5.0 的 3.11.0 改成 The end color of the Custom Range, as HEX color, starting with #.，公共译文按 2.5.0 写，本版没有「自定义范围」这个配色方式，发到本版会描述本版没有的选项。"
+   },
+   "fancymenu.overlay.menu_bar.customization.settings.custom_window_title.tooltip": {
+    "value": "设置一个自定义窗口标题，用它来替换\ndefault 的“Minecraft 1.X.X”标题。",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 Set a custom window title that replaces the default 'Minecraft 1.X.X' title.。2.5.0 的 3.11.0 改成 Set a custom window title that replaces the default 'Minecraft 1.X.X' title.  Supports placeholders. The title updates automatically when their values change.，公共译文按 2.5.0 写，发到本版会描述本版没有的占位符支持。"
+   },
+   "fancymenu.placeholders.negate_number.desc": {
+    "value": "返回给定数字的相反数。\n如果给定数字本来就是负数，就直接返回它本身。",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 Returns the negation of the given number. If the given number is negative, the given number is returned.。2.5.0 的 3.11.0 改成 Returns the given number as a negative number. If the given number is already negative or zero, it is returned unchanged.，公共译文按 2.5.0 写，发到本版会描述与本版不同的取负规则。"
+   },
+   "fancymenu.placeholders.video_background_paused_state.desc": {
+    "value": "按标识符返回 Video 菜单背景的暂停状态。\n如果元素已暂停，则返回 'true'，否则返回 'false'。\n\n要获取背景的标识符，右键编辑器背景，\n然后点“复制背景标识符”。",
+    "why": "本版的 FancyMenu 3.9.14 里原文是 Returns the paused state of a Video menu background by its identifier. Returns 'true' when the element is paused, otherwise returns 'false'.  To get the identifier of a background, right-click the editor background and click on 'Copy Background Identifier'.。2.5.0 的 3.11.0 改成 Returns the paused state of a Video menu background by its identifier. Returns 'true' when the background is paused, otherwise returns 'false'.  To get the identifier of a background, right-click the editor background and click on 'Copy Background Identifier'.，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
+   }
+  },
+  "modernfix": {
+   "modernfix.option.mixin.feature.registry_event_progress": {
+    "value": "在部分加载过程中于后台线程运行 Forge 加载界面，以便在注册内容时显示进度。可能会与某些 GPU 驱动程序存在兼容性问题（例如 macOS），因此在整合包中默认不要启用它。",
+    "why": "本版的 ModernFix 5.27.24 里原文是 Runs the Forge loading screen on a background thread for part of the loading process, to allow progress to be shown while content is being registered. May have compatibility issues with some GPU drivers (e.g. macOS), so do not enable it by default in a modpack.。2.5.0 的 5.28.0 改成 Shows which mod is currently registering its content on the early loading screen, with a progress bar for each registry. If a mod crashes during startup while registering its blocks or items, try disabling this option.，公共译文按 2.5.0 写，本版的这一项是在后台线程上运行 Forge 加载界面，发到本版会描述本版没有的进度条。"
+   }
+  },
+  "herbsandharvest": {
+   "item.herbsandharvest.blueberry_pie_slice": {
+    "value": "车厘子派切片",
+    "why": "本版的香草与收获 22 里原文是「 Cherry Pie Slice」（开头带一个空格）。2.5.0 的 26 改成 Blueberry Pie Slice，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
+   }
+  },
+  "sophisticatedstorage": {
+   "item.sophisticatedstorage.pump_upgrade.tooltip": {
+    "value": "在储罐升级和相邻方块之间泵送流体",
+    "why": "本版的精妙存储 1.6.1 里原文是 Pumps fluids between Tank upgrade and adjacent blocks。2.5.0 的 1.6.24 改成 Pumps fluids between a tank and adjacent blocks，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
+   },
+   "item.sophisticatedstorage.xp_pump_upgrade.tooltip": {
+    "value": "在储罐升级和玩家之间泵送经验",
+    "why": "本版的精妙存储 1.6.1 里原文是 Pumps experience between Tank upgrade and player。2.5.0 的 1.6.24 改成 Pumps experience between a tank and the player，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
+   },
+   "item.sophisticatedstorage.advanced_pump_upgrade.tooltip": {
+    "value": "在储罐升级和相邻方块之间泵送流体\n适用于手持流体容器和世界中的流体方块\n允许过滤泵送的流体",
+    "why": "本版的精妙存储 1.6.1 里原文是 Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped。2.5.0 的 1.6.24 改成 Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
    }
   }
  }
