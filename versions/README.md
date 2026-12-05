@@ -31,7 +31,7 @@ ls -d versions/[0-9]*        # 即 MC_VERSIONS。新建一个目录，就多一�
 | `default_resource_packs.txt` | 该版 `options.txt` 里 `resourcePacks` 的默认顺序。没实测就留空并写明原因，这串顺序必须真正启动一次实例、正常退出才拿得到。照抄别的包会让汉化包被压在内置包下面，而且没有任何提示。留空时安装器不写这一行，只提示玩家先启动一次 | `build_dist.sh`、`test_installer.py` |
 | `generated_baseline.txt` | 该版各类生成物的实测份数，只抄 CI 打印的实测行，逐项注明 run。`build_dist.sh` 与 `verify_dist.py` 的下限都从这里算，取不到就失败。数字掉了先查是不是删错了东西，不许为了通过往下改 | `build_dist.sh`、`verify_dist.py` |
 | `quest_overrides.snbt` | 该版专属的任务书中文（见下文「什么时候把译文分叉」） | `gen_quest_lang_patches.py` 等 |
-| `pack_overrides.json` | 该版专属的资源包差异：`lang` 覆盖单个键，`files` 引用 `src/pack_overrides/<层名>/` 整页覆盖散文。每项都必须写 `why` | `gen_pack_overrides.py` |
+| `pack_overrides.json` | 该版专属的资源包差异：`lang` 覆盖单个键，`files` 引用 `src/pack_overrides/<层名>/` 整页覆盖散文，`literal` 按该版的 jar 重套写死正文的书。每项都必须写 `why` | `gen_pack_overrides.py` |
 | `unobtainable.json` | 该版在 CurseForge 上已被删除的 jar，按 fileID 逐个登记并写 `why` | `fetch_pack.py`、`build_version_db.py` |
 | `unpatchable.json` | `src/upstream/` 里某条改动在这一版套不上，逐条登记并写 `why` | `gen_upstream_patches.py` |
 | `quest_untranslated.json` | 任务书底本（该版上游不带中文时是 en_us）里有意不译的键，分组写 `why`，只认写死的键名。漏登记或登记过期都会失败 | `gen_quest_lang_patches.py` |
