@@ -72,6 +72,8 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 - 每条写明 `why`：哪个 jar、与哪一版逐字节相同、改了什么。
 - 公共层按最新版写，旧版用覆盖保留对它才正确的那份。两个旧版的原文逐字节相同时，同一份覆盖要分别写进各自的 `pack_overrides.json`。
 - 文件层的源放在 `src/pack_overrides/<层名>/`，`assets/` 下的是整页覆盖，`kubejs/` 下的是该版新增的脚本，落在出货树根目录、只许新增。
+- `literal` 处理写死正文的书。这类书只按最新版的 jar 生成，产物发给所有版本。新版入库后，逐个比对 `src/books/literal/` 登记的文件：用 `fetch_one_jar.py` 取新版与每个旧版的 jar，比两边原件的字节。两版 jar 的 sha256 相同时不用比。旧版的原件不同时，在这个旧版的 `literal` 里登记：`jar` 写这一版 `jars.json` 里的完整文件名，`sha1` 写这一版原件的 sha1，`why` 写与新版差在哪里。
+- 旧版已有的 `literal` 登记按新版重验。这个旧版的原件与新版逐字节相同时，删掉这条登记，否则构建会报「白写」失败。仍然不同时，把 `why` 里的最新版改成新版。
 
 `unpatchable.json` 与 `versions/<版本>/upstream/`：把 `src/upstream/` 的全部映射套到新版官方文件上（`gen_upstream_patches.apply_one`），先不带登记试一次，再带上上一版的登记与专属映射试一次。不带时套不上、带上后全部命中的，就照抄到新版，`why` 里的数字按新版文件重数。这两样快速检查不会提醒，漏了要到 `build` 阶段才报错。
 
