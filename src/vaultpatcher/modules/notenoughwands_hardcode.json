@@ -4,7 +4,7 @@
     "authors": "Hoshino Yumeka",
     "dynamic": false,
     "i18n": false,
-    "_说明": "各魔杖物品提示里直接 Component.literal 的文字，没有翻译键。模式值（protect、9 blocks 等）是枚举名，不译。物品提示只在客户端生成，服务端包不带这个模块。"
+    "_说明": "各魔杖物品提示与使用时消息里直接 Component.literal 的文字，没有翻译键。模式值（protect、9 blocks 等）是枚举名，不译。消息在服务端生成后发给玩家，服务端包也要带这个模块。"
   },
   {
     "target_class": [
@@ -26,6 +26,34 @@
       {
         "key": "Sub-mode key (",
         "value": "子模式键（"
+      },
+      {
+        "key": "This block is to hard to take!",
+        "value": "这个方块太硬了，拿不起来！"
+      },
+      {
+        "key": "You are not allowed to take this block!",
+        "value": "你没有权限拿起这个方块！"
+      },
+      {
+        "key": "This block is protected. You cannot take it!",
+        "value": "这个方块受保护，不能拿起！"
+      },
+      {
+        "key": "It is illegal to take this block",
+        "value": "不允许拿起这个方块"
+      },
+      {
+        "key": "Not enough experience!",
+        "value": "经验不足！"
+      },
+      {
+        "key": "This wand can no longer be used!",
+        "value": "这根魔杖已经不能再用了！"
+      },
+      {
+        "key": "Not enough energy to use this wand!",
+        "value": "能量不足，无法使用这根魔杖！"
       }
     ]
   },
@@ -57,6 +85,22 @@
       {
         "key": "switch mode",
         "value": "切换模式"
+      },
+      {
+        "key": "Switched to ",
+        "value": "已切换到 "
+      },
+      {
+        "key": " mode",
+        "value": " 模式"
+      },
+      {
+        "key": "Cleared ",
+        "value": "已清除 "
+      },
+      {
+        "key": " protected blocks",
+        "value": " 个受保护方块"
       }
     ]
   },
@@ -72,6 +116,26 @@
       {
         "key": "change orientation",
         "value": "改变朝向"
+      },
+      {
+        "key": "Switched to ",
+        "value": "已切换到 "
+      },
+      {
+        "key": " mode",
+        "value": " 模式"
+      },
+      {
+        "key": "You don't have the right block",
+        "value": "你没有所需的方块"
+      },
+      {
+        "key": "Nothing to undo!",
+        "value": "没有可撤销的操作！"
+      },
+      {
+        "key": "Select at least one block of the area you want to undo!",
+        "value": "请至少选中要撤销区域里的一个方块！"
       }
     ]
   },
@@ -83,6 +147,14 @@
       {
         "key": "switch mode",
         "value": "切换模式"
+      },
+      {
+        "key": "Switched to ",
+        "value": "已切换到 "
+      },
+      {
+        "key": " mode",
+        "value": " 模式"
       }
     ]
   },
@@ -102,6 +174,62 @@
       {
         "key": "No selected block",
         "value": "未选择方块"
+      },
+      {
+        "key": "Switched to ",
+        "value": "已切换到 "
+      },
+      {
+        "key": " mode",
+        "value": " 模式"
+      },
+      {
+        "key": "Switched to swapping with selected block",
+        "value": "已切换为与选中的方块交换"
+      },
+      {
+        "key": "Switched to swapping with block in offhand",
+        "value": "已切换为与副手中的方块交换"
+      },
+      {
+        "key": "First select a block by sneaking",
+        "value": "请先潜行选择一个方块"
+      },
+      {
+        "key": "You need to hold a block in your offhand!",
+        "value": "副手需要拿着一个方块！"
+      },
+      {
+        "key": "The item in your offhand cannot be placed!",
+        "value": "副手中的物品无法放置！"
+      },
+      {
+        "key": "This block is protected. You cannot replace it!",
+        "value": "这个方块受保护，不能替换！"
+      },
+      {
+        "key": "You don't have the right block",
+        "value": "你没有所需的方块"
+      },
+      {
+        "key": "You cannot select this block!",
+        "value": "你不能选择这个方块！"
+      },
+      {
+        "key": "It is illegal to swap this block",
+        "value": "不允许交换这个方块"
+      },
+      {
+        "key": "Selected block: ",
+        "value": "已选择方块："
+      },
+      {
+        "key": "This block cannot be swapped!",
+        "value": "这个方块不能被交换！"
+      },
+      {
+        "key": "The hardness of this blocks differs too much to swap!",
+        "value": "这些方块的硬度相差太大，无法交换！"
       }
     ]
   },
@@ -113,6 +241,18 @@
       {
         "key": "Wand is empty",
         "value": "魔杖是空的"
+      },
+      {
+        "key": "Something is in the way!",
+        "value": "有东西挡住了！"
+      },
+      {
+        "key": "You cannot select this block!",
+        "value": "你不能选择这个方块！"
+      },
+      {
+        "key": "You took: ",
+        "value": "你拿起了："
       }
     ]
   },
@@ -136,6 +276,14 @@
       {
         "key": "Usage in a machine will be less effective!",
         "value": "机器使用时效果减弱！"
+      },
+      {
+        "key": "Switched to ",
+        "value": "已切换到 "
+      },
+      {
+        "key": " mode",
+        "value": " 模式"
       }
     ]
   },
@@ -147,6 +295,38 @@
       {
         "key": "Captured mob: ",
         "value": "已捕获的生物："
+      },
+      {
+        "key": "Something went wrong trying to spawn creature!",
+        "value": "生成生物时出错了！"
+      },
+      {
+        "key": "There is no mob captured in this wand!",
+        "value": "这根魔杖里没有捕获的生物！"
+      },
+      {
+        "key": "There is already a mob in this wand!",
+        "value": "这根魔杖里已经有一只生物了！"
+      },
+      {
+        "key": "I don't think that player would appreciate being captured!",
+        "value": "那名玩家应该不会乐意被捕获！"
+      },
+      {
+        "key": "It is not possible to capture hostile mobs with this wand!",
+        "value": "这根魔杖无法捕获敌对生物！"
+      },
+      {
+        "key": "It is not possible to capture passive mobs with this wand!",
+        "value": "这根魔杖无法捕获被动生物！"
+      },
+      {
+        "key": "It is illegal to take this entity",
+        "value": "不允许捕获这个实体"
+      },
+      {
+        "key": "Please select a living entity!",
+        "value": "请选择一个生物！"
       }
     ]
   },
@@ -158,6 +338,22 @@
       {
         "key": "Right click on creature to freeze creature.",
         "value": "右键单击生物以将其冻结。"
+      },
+      {
+        "key": "You cannot use this on players!",
+        "value": "不能对玩家使用！"
+      },
+      {
+        "key": "It is not possible to freeze hostile mobs with this wand!",
+        "value": "这根魔杖无法冻结敌对生物！"
+      },
+      {
+        "key": "It is not possible to freeze passive mobs with this wand!",
+        "value": "这根魔杖无法冻结被动生物！"
+      },
+      {
+        "key": "Please select a living entity!",
+        "value": "请选择一个生物！"
       }
     ]
   },
@@ -169,6 +365,52 @@
       {
         "key": "Left click on creature to apply effect",
         "value": "左键单击生物以施加效果"
+      },
+      {
+        "key": "It is not possible to add effects to hostile mobs with this wand!",
+        "value": "这根魔杖无法给敌对生物施加效果！"
+      },
+      {
+        "key": "It is not possible to add effects to passive mobs with this wand!",
+        "value": "这根魔杖无法给被动生物施加效果！"
+      },
+      {
+        "key": "Please select a living entity!",
+        "value": "请选择一个生物！"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.protectionwand.ProtectedBlocks"
+    ],
+    "pairs": [
+      {
+        "key": "This block is already protected!",
+        "value": "这个方块已经受保护了！"
+      },
+      {
+        "key": "Maximum number of protected blocks reached!",
+        "value": "受保护方块数量已达上限！"
+      },
+      {
+        "key": "This block is not protected!",
+        "value": "这个方块没有受保护！"
+      },
+      {
+        "key": "You have no permission to unprotect this block!",
+        "value": "你没有权限取消保护这个方块！"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.wands.Items.TeleportationWand"
+    ],
+    "pairs": [
+      {
+        "key": "You will suffocate if you teleport there!",
+        "value": "传送到那里会窒息！"
       }
     ]
   }
