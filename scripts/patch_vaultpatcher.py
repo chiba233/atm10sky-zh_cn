@@ -81,9 +81,8 @@ def sha256(b):
 def fetch(url, want, name):
     """按 sha256 取一份东西，缓存在 build/vpcache/<sha256>。哈希对不上就退出。
 
-    限速要退避重试。Maven Central 对 CI 的出口 IP 会回 429，一次就把整个构建
-    带走——而这不是「补丁不适用」，只是这一秒不给下。退避重试之后仍然失败才算
-    失败：异常照样抛出去，哈希照样核，没有任何一条路会让没核过的字节混进来。
+    Maven Central 会对 CI 的出口 IP 返回 429，所以遇到限速要退避重试。
+    重试用完仍失败就报错。下载到的内容照样核对 sha256。
     """
     CACHE.mkdir(parents=True, exist_ok=True)
     c = CACHE / want
