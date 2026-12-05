@@ -1,11 +1,11 @@
 ---
 name: add-pack-version
-description: 给本仓库加一个新的 All the Mods 10: To the Sky 整合包版本（例如 2.0.7）：声明构建目标、取 CI 生成的基线入库、处理 CI 报红、补译新版带进来的文本、写文档，全部放在一个「适配 <版本>」的 PR 里。用于 ATM10 Sky 发了新版、要让汉化包支持它的时候。
+description: 给本仓库加一个新的 All the Mods 10: To the Sky 整合包版本（例如 2.0.7）：声明构建目标、取 CI 生成的基线入库、处理 CI 报错、补译新版带进来的文本、写文档，全部放在一个「适配 <版本>」的 PR 里。用于 ATM10 Sky 发了新版、要让汉化包支持它的时候。
 ---
 
 # 新版本入库
 
-ATM10 Sky 发了新版，要让汉化包支持它。整个适配放在**一个分支、一个 PR** 里，标题写 `feat: 适配整合包 <版本>`。不按模组拆成多个 PR。审查提出的新问题另开 PR，不塞进这一个。
+ATM10 Sky 发了新版，要让汉化包支持它。整个适配放在一个分支、一个 PR 里，标题写 `feat: 适配整合包 <版本>`。不按模组拆成多个 PR。审查提出的新问题另开 PR，不塞进这一个。
 
 先读 `AGENTS.md`，尤其是「覆盖率与缺口的口径」和「Git 与 PR」。
 
@@ -32,7 +32,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 
 ## 第二步：取 CI 生成的基线入库
 
-推送后，`build` 会故意报红。它会上传 artifact `new-version-baseline-<版本>`，里面有：
+推送后，`build` 会故意失败。它会上传 artifact `new-version-baseline-<版本>`，里面有：
 
 - `versions/<版本>/overrides.sha256`：官方 overrides 的内容指纹
 - `versions/db/<版本>/`：`jars.json`、`keybinds.json`、`quest_baseline.json`、`vaultpatcher.json`、`lang_baseline_local.json`
@@ -50,7 +50,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 | 缺 `versions/<版本>/generated_baseline.txt` | 包已经打出来了，只差该版基线，见第六步 |
 | manifest 里有 jar 下不来（`/download` 返回 404） | 写进 `versions/<版本>/unobtainable.json`，`_why` 写明 fileID、projectID、缺的是哪部分 |
 
-闸红了是包不达标。改内容，不改闸。
+检查失败说明包不达标。改内容，不改检查。
 
 ## 第三步：两份登记表按本版实测重写
 
@@ -65,15 +65,15 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 
 逐项对照上一版的 `versions/<上一版>/`，判断哪些在新版仍然适用。
 
-`pack_overrides.json` 的判据是**行为变了，不是英文变了**：
+`pack_overrides.json` 的判据是行为变了，不是英文变了：
 
 - 参数个数变了（一份中文没法同时对两版成立）、描述的行为变了（旧译文发到新版会说错），这两类才分叉。
 - 只是措辞细化的，公共层按新版原文写，不分叉。
 - 每条写明 `why`：哪个 jar、与哪一版逐字节相同、改了什么。
-- 公共层按**最新版**写，旧版用覆盖保留对它才正确的那份。两个旧版的原文逐字节相同时，同一份覆盖要分别写进各自的 `pack_overrides.json`。
+- 公共层按最新版写，旧版用覆盖保留对它才正确的那份。两个旧版的原文逐字节相同时，同一份覆盖要分别写进各自的 `pack_overrides.json`。
 - 文件层的源放在 `src/pack_overrides/<层名>/`，`assets/` 下的是整页覆盖，`kubejs/` 下的是该版新增的脚本，落在出货树根目录、只许新增。
 
-`unpatchable.json` 与 `versions/<版本>/upstream/`：把 `src/upstream/` 的全部映射套到新版官方文件上（`gen_upstream_patches.apply_one`），先不带登记试一次，再带上上一版的登记与专属映射试一次。不带时套不上、带上后全部命中的，就照抄到新版，`why` 里的数字按新版文件重数。这两样快闸不会提醒，漏了要到 `build` 阶段才报红。
+`unpatchable.json` 与 `versions/<版本>/upstream/`：把 `src/upstream/` 的全部映射套到新版官方文件上（`gen_upstream_patches.apply_one`），先不带登记试一次，再带上上一版的登记与专属映射试一次。不带时套不上、带上后全部命中的，就照抄到新版，`why` 里的数字按新版文件重数。这两样快速检查不会提醒，漏了要到 `build` 阶段才报错。
 
 `unobtainable.json`：只在新版 `jars.json` 的 `unobtainable` 不为空时才需要。
 
@@ -81,7 +81,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 
 ## 第五步：找出新版带进来的文本
 
-底本用这一版钉的 jar：
+底本用这一版记录的 jar：
 
 - 新版 jar：`versions/db/<版本>/jars.json` 入库后，用 `fetch_one_jar.py <版本> <文件名> <目录>` 取。装好的整合包确实是这一版时，才能直接读它的 `mods/`。
 - 旧版 jar：`fetch_one_jar.py <上一版> <文件名> <目录>`。整合包已经原地升级、旧 jar 不在了，也照样取得到。
@@ -94,7 +94,7 @@ python3 scripts/fetch_pack.py <版本> build/packsrc/<版本> --no-jars
 | 按键显示名 | `key.<modid>.*` 这类键在 jar 的 `en_us` 里有、`zh_cn` 没有兜底时，按键设置里会显示英文。`versions/db/<版本>/keybinds.json` 只记注册名，不记显示名，所以这类缺口要去 jar 的 `en_us` 里找 |
 | 任务书 | 跑 `python3 scripts/check_en_drift.py <上一版> <版本>`。本包的任务书是全量覆盖，所以零漂移时译文直接通用 |
 | 任务书标题横幅 | 新章节的横幅在 `scripts/gen_quest_banners.py` 登记。文案写死在表里，与章节标题核验，改章节标题要同时改它 |
-| 导览书 | 只补**完全没有中文**的新页。模组自带中文跟不上新英文时，不覆盖 |
+| 导览书 | 只补完全没有中文的新页。模组自带中文跟不上新英文时，不覆盖 |
 | VaultPatcher | 升级了的 jar 由 CI 重新核对，按 `vaultpatcher-db` 的结果处理 |
 | 可选的拼音搜索 JEC | 查有没有新版，以及新版是否还能注入升级后的 JEI、终端类模组 |
 
