@@ -46,6 +46,12 @@
     "value": "在部分加载过程中于后台线程运行 Forge 加载界面，以便在注册内容时显示进度。可能会与某些 GPU 驱动程序存在兼容性问题（例如 macOS），因此在整合包中默认不要启用它。",
     "why": "本版的 ModernFix 5.27.27 里原文是 Runs the Forge loading screen on a background thread for part of the loading process, to allow progress to be shown while content is being registered. May have compatibility issues with some GPU drivers (e.g. macOS), so do not enable it by default in a modpack.。2.5.0 的 5.28.0 改成 Shows which mod is currently registering its content on the early loading screen, with a progress bar for each registry. If a mod crashes during startup while registering its blocks or items, try disabling this option.，公共译文按 2.5.0 写，本版的这一项是在后台线程上运行 Forge 加载界面，发到本版会描述本版没有的进度条。"
    }
+  },
+  "herbsandharvest": {
+   "item.herbsandharvest.blueberry_pie_slice": {
+    "value": "车厘子派切片",
+    "why": "本版的香草与收获 24 里原文是「 Cherry Pie Slice」（开头带一个空格）。2.5.0 的 26 改成 Blueberry Pie Slice，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
+   }
   }
  }
 }
