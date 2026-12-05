@@ -3,7 +3,7 @@
  "mod": "ars_nouveau",
  "files": {
   "data/ars_nouveau/recipe/tomes/alex_tome.json": {
-   "sha1": "e528680631007bc98e84d974172f03e668a3a2d6",
+   "sha1": "db1897efd4c352568dccd8f1ded0a4c0794fdc58",
    "t": [
     [
      "For those who can't settle with just a tiny hut.",
@@ -16,7 +16,7 @@
    ]
   },
   "data/ars_nouveau/recipe/tomes/arachne_tome.json": {
-   "sha1": "105d4ab6f0b8e631e1a78b600e9070d6ab41184e",
+   "sha1": "27dbf1dd7918b91c335aaa854ed88b9d1b70a4aa",
    "t": [
     [
      "Creates three snaring projectiles.",
@@ -29,7 +29,7 @@
    ]
   },
   "data/ars_nouveau/recipe/tomes/aurellia_tome.json": {
-   "sha1": "0ce6c38f83ddb7c5f189ed17718b25c77113ee5e",
+   "sha1": "b74630e0bb3fa52e38109fc17146172495067fd0",
    "t": [
     [
      "The bite from this storm is worse than its bark.",
@@ -42,7 +42,7 @@
    ]
   },
   "data/ars_nouveau/recipe/tomes/bailey_tome.json": {
-   "sha1": "b2a93baecbb15583d90a2d5af24291a64d341d3f",
+   "sha1": "03d7b9e8d81b077112139674165a5c9170a64963",
    "t": [
     [
      "To the MOOn",
@@ -55,7 +55,7 @@
    ]
   },
   "data/ars_nouveau/recipe/tomes/beepsterr_tome.json": {
-   "sha1": "7d7182f4c3c8e73b8499f8289a4e60ff95a80f76",
+   "sha1": "62e2515f3d4448c5c32e5c47f89315f092b0768e",
    "t": [
     [
      "It's covered in dirt and moss..",
