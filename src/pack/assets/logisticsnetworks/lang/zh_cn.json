@@ -58,7 +58,7 @@
   "gui.logisticsnetworks.computer.lnet_file_ops": "写入 .lnet 文件",
   "gui.logisticsnetworks.computer.lnet_files": "文件",
   "gui.logisticsnetworks.computer.lnet_files_refreshed": "找到 %s 个 .lnet 文件",
-  "gui.logisticsnetworks.computer.lnet_invalid_file": ".lnet 文件无效",
+  "gui.logisticsnetworks.computer.lnet_invalid_file": "无效的 .lnet：%s",
   "gui.logisticsnetworks.computer.lnet_invalid_label": "标号数据无效",
   "gui.logisticsnetworks.computer.lnet_label_selected": "已选择标号 %s",
   "gui.logisticsnetworks.computer.lnet_labels": "标号",

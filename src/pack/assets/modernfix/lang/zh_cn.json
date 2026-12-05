@@ -144,7 +144,7 @@
  "modernfix.option.mixin.bugfix.world_screen_skipped": "修复了 MC-251068：删除最后一个世界后会返回到空的世界列表。",
  "modernfix.option.mixin.feature.blockentity_incorrect_thread": "**这是一个调试选项，不应在正常游戏过程中启用。** 尝试检测在错误线程上与方块实体交互的模组，并让游戏在崩溃时提供更多信息，而不是抛出含糊不清的 ConcurrentModificationException",
  "modernfix.option.mixin.feature.cause_lag_by_disabling_threads": "禁用游戏在服务器和区块渲染中使用工作线程。**这会在几乎所有硬件上让性能变得更差**，并且只应在客户端上启用，前提是你非常清楚自己在做什么，而且大概也只适用于物理 CPU 核心非常少（2 个或更少）的硬件。在这些少见的情况下，由于对有限核心的争用更少，它可以减少卡顿尖峰。",
- "modernfix.option.mixin.feature.registry_event_progress": "在部分加载过程中于后台线程运行 Forge 加载界面，以便在注册内容时显示进度。可能会与某些 GPU 驱动程序存在兼容性问题（例如 macOS），因此在整合包中默认不要启用它。",
+ "modernfix.option.mixin.feature.registry_event_progress": "在早期加载界面上显示当前正在注册内容的模组，并为每个注册表显示一个进度条。如果有模组在启动时注册方块或物品的过程中崩溃，请尝试禁用此选项。",
  "modernfix.option.mixin.feature.remove_chat_signing": "阻止 Minecraft 客户端获取用于聊天签名的密钥对。这会禁用客户端对聊天消息进行签名的能力（类似于“禁用聊天举报”，但实现方式更简单，不过对用户没有那么友好）。",
  "modernfix.option.mixin.feature.remove_telemetry": "阻止 Minecraft 客户端向 Mojang 发送遥测数据。反正对于模组环境的实例来说，这些遥测数据通常对他们也没什么意义。",
  "modernfix.option.mixin.perf.chunk_meshing": "对原版区块网格构建逻辑进行一些小幅优化（如果安装了完全替换区块渲染的模组，则不会生效）。",

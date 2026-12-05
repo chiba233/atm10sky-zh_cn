@@ -32,6 +32,38 @@
    "key.logisticsnetworks.wrench_colors": {
     "value": "编辑扳手配色",
     "why": "本版的物流网络 1.15.0 里原文是 Edit Wrench Colors，扳手只能改配色。2.2.0 的 1.17.2 改成 Wrench Settings，公共译文按 2.2.0 写。"
+   },
+   "gui.logisticsnetworks.computer.lnet_invalid_file": {
+    "value": ".lnet 文件无效",
+    "why": "本版的物流网络 1.15.0 里原文是 Invalid .lnet file。2.5.0 的 1.18.1 改成 Invalid .lnet: %s，公共译文按 2.5.0 写，新版多了一个 %s 参数，发到本版会因参数不足显示成未替换的模板。"
+   }
+  },
+  "fancymenu": {
+   "fancymenu.editor.shortcuts.cut": {
+    "value": "Ctrl + U",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 Ctrl + U。2.5.0 的 3.11.0 改成 Ctrl + X，公共译文按 2.5.0 写，发到本版会显示错误的剪切快捷键。"
+   },
+   "fancymenu.placeholders.error.text_too_long": {
+    "value": "§c§l错误：§r文本太长，无法解析占位符！最长 17,000 个字符！",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 §c§lERROR: §rText too long to parse placeholders! 17,000 characters at max!。2.5.0 的 3.11.0 改成 §c§lERROR: §rThis text is too long to replace its placeholders! It can have up to %s characters.，公共译文按 2.5.0 写，新版多了一个 %s 参数，发到本版会因参数不足显示成未替换的模板。"
+   },
+   "fancymenu.decoration_overlays.rain.puddles.desc": {
+    "value": "雨滴击中表面时是否会出现水坑。",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 If puddles should appear when raindrops hit surfaces.。2.5.0 的 3.11.0 改成 If elements and the bottom of the screen should get a thin wet film that ripples where raindrops hit it.，公共译文按 2.5.0 写，发到本版会描述本版没有的水膜效果。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_start.desc": {
+    "value": "第一个树叶颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 The first leaf color, as HEX color, starting with #.。2.5.0 的 3.11.0 改成 The start color of the Custom Range, as HEX color, starting with #.，公共译文按 2.5.0 写，本版没有「自定义范围」这个配色方式，发到本版会描述本版没有的选项。"
+   },
+   "fancymenu.decoration_overlays.leaves.color_end.desc": {
+    "value": "第二个树叶颜色，使用以 # 开头的 HEX 颜色值。",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 The second leaf color, as HEX color, starting with #.。2.5.0 的 3.11.0 改成 The end color of the Custom Range, as HEX color, starting with #.，公共译文按 2.5.0 写，本版没有「自定义范围」这个配色方式，发到本版会描述本版没有的选项。"
+   }
+  },
+  "modernfix": {
+   "modernfix.option.mixin.feature.registry_event_progress": {
+    "value": "在部分加载过程中于后台线程运行 Forge 加载界面，以便在注册内容时显示进度。可能会与某些 GPU 驱动程序存在兼容性问题（例如 macOS），因此在整合包中默认不要启用它。",
+    "why": "本版的 ModernFix 5.27.24 里原文是 Runs the Forge loading screen on a background thread for part of the loading process, to allow progress to be shown while content is being registered. May have compatibility issues with some GPU drivers (e.g. macOS), so do not enable it by default in a modpack.。2.5.0 的 5.28.0 改成 Shows which mod is currently registering its content on the early loading screen, with a progress bar for each registry. If a mod crashes during startup while registering its blocks or items, try disabling this option.，公共译文按 2.5.0 写，本版的这一项是在后台线程上运行 Forge 加载界面，发到本版会描述本版没有的进度条。"
    }
   }
  }
