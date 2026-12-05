@@ -128,5 +128,252 @@
     "why": "本版的精妙存储 1.6.1 里原文是 Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped。2.5.0 的 1.6.24 改成 Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
    }
   }
+ },
+ "literal": {
+  "data/ars_nouveau/recipe/tomes/alex_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "e528680631007bc98e84d974172f03e668a3a2d6",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，彩虹色去掉了 r、g、b 三个值。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/arachne_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "105d4ab6f0b8e631e1a78b600e9070d6ab41184e",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/aurellia_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "0ce6c38f83ddb7c5f189ed17718b25c77113ee5e",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/bailey_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "b2a93baecbb15583d90a2d5af24291a64d341d3f",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/beepsterr_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "7d7182f4c3c8e73b8499f8289a4e60ff95a80f76",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/bugcolez_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "885c0d209e12046747969a4e8b31f79f2cd783f3",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/chems_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "db9c6bae150b7d302c2494b39c0269df669c1f86",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，2 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/chosenarchitect_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "e28dc8bf2115d8d9ec45346dbe6c8dbbbd7c3af5",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/cocoaeyebrows_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "714768b42f5e1653cbde236787a81c703ddb98f6",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/crowdrone_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "39c9f22924742b4daa0f578c60d984f6ab955b61",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/darkfira_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "054b080ff72b9e3a5326bf23dbeb906a96216311",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/farfalla_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "4f2283b2e9f56189ce52abf7d83edf2e8bd6e272",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/fireball_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "9814473c847a1687bb7bc1334a8b548fd8c9e0de",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/frantastic_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "0534814d146353e51175eab8ec4ea2d68e23ec9a",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，4 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/glow_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "8fec2a975ca25efa8ca455f23d7e282200fce2e8",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/gootastic_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "7840e307840bda0febb040684a61fb5174e1b4cf",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/ivy_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "e49de3cfeb79100e6833ab88ef3ad7e9448a1644",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/kamiihoney_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "adc0d7964391e8f023713b80db4adb68c45c5df9",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，2 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/kirin_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "e535e9e3cc7d4303614abeb62957513383b47db1",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/lootz_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "001b8e0ee008e93048767f9d694110520479405d",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/lufia_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "414686866c1dd26aac7c8e97a979ba5da3f0d90b",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/lyrellion_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "d87e9d843e822ec3e9685c59c2c70e7e06ba6236",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/mystifi_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "9f96c858735456105c72d6e9ea329c726c4a99f8",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/nikk_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "5a48d02bb26065707854dc0412624ab78f04a0b5",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/othy_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "a761fd18f183b941d75791fb1c113d0a55409bc0",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/pandoxyy_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "4f210ad04b0393f66a85c5182613a3b99d6d5ce1",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/plauged757_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "dd6e9a09c6045d21096f8010aa89aaf48bb2c80a",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/poseidon_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "fb27022542a3f1ff7e05b23b290e56b265e6d26e",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/pranks_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "4497f802a633d6ae844e3bd60dfc24f902b461ef",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/renew_rune_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "0da43c153ed2b03498056f7f1be8db99cfc30a16",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/riftderp_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "bae05ed04e53e5a1c95c03ea068c656baa7b190f",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/sebuss_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "756057286bf8cb0add42a06e0a5a8809be2f7e5c",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，2 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/shadow_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "731ff156cf6cc695b3834e604cd995d67546fe69",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/shoob_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "79ec54bdc4f8e6681a1d3b8f38f9e267a88fe650",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，2 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/silvanus_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "460917c575cf82cab1b1830494c7404da9c18bc1",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/sloppybox_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "413daeb8f784f4868981fa435bc999deff3aa858",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/spinoftw_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "410061c52d2225c21cb0c97a86bbf8ddd4407123",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/takeoff_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "0f8084b4279bded4ddf34d081de0778dde12ef61",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/toxin_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "3576672c719f49c05add0bba6f54bb98e7a2bb36",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/treeleafs_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "28e1efc3299c85f5b357e162cf557b085caf4801",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，2 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/uni_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "0ebf70c421a9d25d22bbb1a9a4ec54ba0462c227",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/urticantodin_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "9ebcab132ea8243d4f36f9e36e311b93241b2297",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type，2 处粒子效果加了运动类型 ars_nouveau:none。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/vault_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "0936edc22b65891b36c013ee389b47be236d6af3",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/warp_impact_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "f03a2d6e0b54094674e3f5dd1486cc30529b5e2f",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/worsecookie_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "8ac9967e76a30ce5fa52f8b57afb250735016ad6",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/xacris_2_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "2e67715f49d20e180c80ac4cf236b89125da84e1",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/xacris_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "1d70462a18f39a404cc29d4c68d0e632bac82f6f",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/yeet_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "104ce2dbc4167ccf6d2128e64aa54e6be623a605",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  },
+  "data/ars_nouveau/recipe/tomes/yuukiukami_tome.json": {
+   "jar": "ars_nouveau-1.21.1-5.13.3.jar",
+   "sha1": "13facc75986745e095964fbd614c751d51454df5",
+   "why": "本版 Ars Nouveau 5.13.3 的这份配方里颜色字段写作 id。2.5.0 的 5.14.0 把它改成 type。写死正文的书按 2.5.0 的 jar 生成，不登记的话本版拿到的是 5.14.0 的配方数据。"
+  }
  }
 }
