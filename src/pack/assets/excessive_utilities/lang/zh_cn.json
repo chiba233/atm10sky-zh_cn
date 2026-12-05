@@ -112,5 +112,13 @@
   "tooltip.excessive_utilities.not_yet_implented": "尚未实现",
   "tooltip.excessive_utilities.wardens_wake": "一只放弃了的监守者留下的东西",
   "block.excessive_utilities.climograph_base_unit": "基本气象单元",
-  "biome.minecraft.is_overworld": "主世界类群系"
+  "biome.minecraft.is_overworld": "主世界类群系",
+  "attribute.name.excessive_utilities.soul_rending.desc": "攻击后，目标的最大生命值减少此数值，并随时间恢复。",
+  "message.excessive_utilities.tlm.assign.occupied": "寂灭纪元区块 %d, %d 已分配给 %s。",
+  "message.excessive_utilities.tlm.assign.success": "已将 %s 分配到寂灭纪元区块 %d, %d。",
+  "message.excessive_utilities.tlm.assign.wrong_dimension": "此命令必须由位于寂灭纪元的玩家执行。",
+  "message.excessive_utilities.tlm.destination_conflict": "此传送门保存的目的地与另一名玩家的分配冲突。请联系管理员修复。",
+  "message.excessive_utilities.tlm.query": "%s 被分配到寂灭纪元的区块 %d, %d。",
+  "message.excessive_utilities.tlm.query.none": "%s 没有寂灭纪元的目的地。",
+  "message.excessive_utilities.tlm.single_player": "必须且只能指定一名玩家。"
 }

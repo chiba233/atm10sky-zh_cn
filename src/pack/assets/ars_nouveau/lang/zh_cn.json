@@ -2480,5 +2480,11 @@
   "ars_nouveau.tome_name.xacris_2_tome": "Xacris 的烟花秀",
   "ars_nouveau.tome_name.xacris_tome": "Xacris 的小屋",
   "ars_nouveau.tome_name.yeet_tome": "脱轨",
-  "ars_nouveau.tome_name.yuukiukami_tome": "Yuuki 的矿物同化器"
+  "ars_nouveau.tome_name.yuukiukami_tome": "Yuuki 的矿物同化器",
+  "ars_nouveau.book_offset": "法术书 Y 偏移：",
+  "ars_nouveau.click_to_add": "点击收藏颜色",
+  "ars_nouveau.gradient_color_2": "可选，右键移除。",
+  "ars_nouveau.gradient_mode": "渐变色模式",
+  "ars_nouveau.right_click_to_remove": "右键移除",
+  "ars_nouveau.solid_mode": "纯色模式"
 }

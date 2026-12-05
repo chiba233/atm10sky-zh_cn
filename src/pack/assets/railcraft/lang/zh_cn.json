@@ -1155,5 +1155,14 @@
   "tips.railcraft.bed_minecart.keys": "按 %s 下车，按 %s 睡觉",
   "item.railcraft.netherite_tunnel_bore_head": "下界合金掘进机钻头",
   "railcraft.configuration.boilersExplode": "锅炉会爆炸",
-  "railcraft.configuration.lockingTrackTrainDelay": "锁定铁轨列车延迟"
+  "railcraft.configuration.lockingTrackTrainDelay": "锁定铁轨列车延迟",
+  "item.railcraft.iceman_backpack": "冰原旅者背包",
+  "item.railcraft.signalman_backpack": "信号工背包",
+  "item.railcraft.trackman_backpack": "铁路工背包",
+  "item.railcraft.woven_iceman_backpack": "编织的冰原旅者背包",
+  "item.railcraft.woven_signalman_backpack": "编织的信号工背包",
+  "item.railcraft.woven_trackman_backpack": "编织的铁路工背包",
+  "railcraft.configuration.smoothCartMovement": "平滑矿车移动",
+  "railcraft.configuration.turbineEnergyOutputRateMultiplier": "蒸汽涡轮机能量输出速率倍率",
+  "railcraft.configuration.turbinePowerMultiplier": "蒸汽涡轮机功率倍率"
 }
