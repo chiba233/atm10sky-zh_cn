@@ -1,0 +1,175 @@
+[
+  {
+    "name": "notenoughwands_hardcode_zh_cn",
+    "authors": "Hoshino Yumeka",
+    "dynamic": false,
+    "i18n": false,
+    "_说明": "各魔杖物品提示里直接 Component.literal 的文字，没有翻译键。模式值（protect、9 blocks 等）是枚举名，不译。物品提示只在客户端生成，服务端包不带这个模块。"
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.wands.Items.GenericWand"
+    ],
+    "pairs": [
+      {
+        "key": "Energy: ",
+        "value": "能量："
+      },
+      {
+        "key": "Mode key (",
+        "value": "模式键（"
+      },
+      {
+        "key": ") to ",
+        "value": "）："
+      },
+      {
+        "key": "Sub-mode key (",
+        "value": "子模式键（"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.protectionwand.items.ProtectionWand"
+    ],
+    "pairs": [
+      {
+        "key": "Mode: ",
+        "value": "模式："
+      },
+      {
+        "key": "Master wand",
+        "value": "管理员魔杖"
+      },
+      {
+        "key": "Id: ",
+        "value": "ID："
+      },
+      {
+        "key": "Number of protected blocks: ",
+        "value": "受保护方块数："
+      },
+      {
+        "key": "Right click to protect or unprotect a block.",
+        "value": "右键单击方块以保护或取消保护。"
+      },
+      {
+        "key": "switch mode",
+        "value": "切换模式"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.buildingwands.items.BuildingWand"
+    ],
+    "pairs": [
+      {
+        "key": "switch mode",
+        "value": "切换模式"
+      },
+      {
+        "key": "change orientation",
+        "value": "改变朝向"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.buildingwands.items.DisplacementWand"
+    ],
+    "pairs": [
+      {
+        "key": "switch mode",
+        "value": "切换模式"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.buildingwands.items.SwappingWand"
+    ],
+    "pairs": [
+      {
+        "key": "switch mode",
+        "value": "切换模式"
+      },
+      {
+        "key": "Will swap with block in offhand",
+        "value": "将与副手中的方块交换"
+      },
+      {
+        "key": "No selected block",
+        "value": "未选择方块"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.buildingwands.items.MovingWand"
+    ],
+    "pairs": [
+      {
+        "key": "Wand is empty",
+        "value": "魔杖是空的"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.wands.Items.AccelerationWand"
+    ],
+    "pairs": [
+      {
+        "key": "change speed",
+        "value": "改变速度"
+      },
+      {
+        "key": "Usage in a machine has been disabled in config!",
+        "value": "配置已禁止机器使用这根魔杖！"
+      },
+      {
+        "key": "Usage in a machine will cost more!",
+        "value": "机器使用时消耗更多！"
+      },
+      {
+        "key": "Usage in a machine will be less effective!",
+        "value": "机器使用时效果减弱！"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.wands.Items.CapturingWand"
+    ],
+    "pairs": [
+      {
+        "key": "Captured mob: ",
+        "value": "已捕获的生物："
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.wands.Items.FreezingWand"
+    ],
+    "pairs": [
+      {
+        "key": "Right click on creature to freeze creature.",
+        "value": "右键单击生物以将其冻结。"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "romelo333.notenoughwands.modules.wands.Items.PotionWand"
+    ],
+    "pairs": [
+      {
+        "key": "Left click on creature to apply effect",
+        "value": "左键单击生物以施加效果"
+      }
+    ]
+  }
+]
