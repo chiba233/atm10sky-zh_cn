@@ -36,6 +36,10 @@
    "gui.logisticsnetworks.computer.lnet_invalid_file": {
     "value": ".lnet 文件无效",
     "why": "本版的物流网络 1.15.0 里原文是 Invalid .lnet file。2.5.0 的 1.18.1 改成 Invalid .lnet: %s，公共译文按 2.5.0 写，新版多了一个 %s 参数，发到本版会因参数不足显示成未替换的模板。"
+   },
+   "gui.logisticsnetworks.node.filter.unfilterable": {
+    "value": "这种频道类型无法过滤",
+    "why": "本版的物流网络 1.15.0 里原文是 This channel type can't be filtered。2.5.0 的 1.18.1 改成 Energy and Source can't be filtered，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
    }
   },
   "fancymenu": {
@@ -58,6 +62,18 @@
    "fancymenu.decoration_overlays.leaves.color_end.desc": {
     "value": "第二个树叶颜色，使用以 # 开头的 HEX 颜色值。",
     "why": "本版的 FancyMenu 3.9.12 里原文是 The second leaf color, as HEX color, starting with #.。2.5.0 的 3.11.0 改成 The end color of the Custom Range, as HEX color, starting with #.，公共译文按 2.5.0 写，本版没有「自定义范围」这个配色方式，发到本版会描述本版没有的选项。"
+   },
+   "fancymenu.overlay.menu_bar.customization.settings.custom_window_title.tooltip": {
+    "value": "设置一个自定义窗口标题，用它来替换\ndefault 的“Minecraft 1.X.X”标题。",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 Set a custom window title that replaces the default 'Minecraft 1.X.X' title.。2.5.0 的 3.11.0 改成 Set a custom window title that replaces the default 'Minecraft 1.X.X' title.  Supports placeholders. The title updates automatically when their values change.，公共译文按 2.5.0 写，发到本版会描述本版没有的占位符支持。"
+   },
+   "fancymenu.placeholders.negate_number.desc": {
+    "value": "返回给定数字的相反数。\n如果给定数字本来就是负数，就直接返回它本身。",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 Returns the negation of the given number. If the given number is negative, the given number is returned.。2.5.0 的 3.11.0 改成 Returns the given number as a negative number. If the given number is already negative or zero, it is returned unchanged.，公共译文按 2.5.0 写，发到本版会描述与本版不同的取负规则。"
+   },
+   "fancymenu.placeholders.video_background_paused_state.desc": {
+    "value": "按标识符返回 Video 菜单背景的暂停状态。\n如果元素已暂停，则返回 'true'，否则返回 'false'。\n\n要获取背景的标识符，右键编辑器背景，\n然后点“复制背景标识符”。",
+    "why": "本版的 FancyMenu 3.9.12 里原文是 Returns the paused state of a Video menu background by its identifier. Returns 'true' when the element is paused, otherwise returns 'false'.  To get the identifier of a background, right-click the editor background and click on 'Copy Background Identifier'.。2.5.0 的 3.11.0 改成 Returns the paused state of a Video menu background by its identifier. Returns 'true' when the background is paused, otherwise returns 'false'.  To get the identifier of a background, right-click the editor background and click on 'Copy Background Identifier'.，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
    }
   },
   "modernfix": {
@@ -70,6 +86,20 @@
    "item.herbsandharvest.blueberry_pie_slice": {
     "value": "车厘子派切片",
     "why": "本版的香草与收获 21 里原文是「 Cherry Pie Slice」（开头带一个空格）。2.5.0 的 26 改成 Blueberry Pie Slice，公共译文按 2.5.0 写，发到本版会与本版的英文原文对不上。"
+   }
+  },
+  "sophisticatedstorage": {
+   "item.sophisticatedstorage.pump_upgrade.tooltip": {
+    "value": "在储罐升级和相邻方块之间泵送流体",
+    "why": "本版的精妙存储 1.5.91 里原文是 Pumps fluids between Tank upgrade and adjacent blocks。2.5.0 的 1.6.24 改成 Pumps fluids between a tank and adjacent blocks，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
+   },
+   "item.sophisticatedstorage.xp_pump_upgrade.tooltip": {
+    "value": "在储罐升级和玩家之间泵送经验",
+    "why": "本版的精妙存储 1.5.91 里原文是 Pumps experience between Tank upgrade and player。2.5.0 的 1.6.24 改成 Pumps experience between a tank and the player，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
+   },
+   "item.sophisticatedstorage.advanced_pump_upgrade.tooltip": {
+    "value": "在储罐升级和相邻方块之间泵送流体\n适用于手持流体容器和世界中的流体方块\n允许过滤泵送的流体",
+    "why": "本版的精妙存储 1.5.91 里原文是 Pumps Fluids between Tank upgrade and adjacent blocks Works with fluid containers in hand and fluid blocks in world Allows to filter which fluids are pumped。2.5.0 的 1.6.24 改成 Pumps fluids between a tank and adjacent blocks Works with fluid containers in hand and fluid blocks in the world Allows filtering which fluids are pumped，公共译文按 2.5.0 写，本版的精妙存储还没有储罐方块，发到本版会描述本版没有的用法。"
    }
   }
  }
