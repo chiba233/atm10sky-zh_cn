@@ -566,6 +566,26 @@
    }
   ]
  },
+ "ae2things_hardcode.json": {
+  "blocks": [
+   {
+    "classes": {
+     "io.github.projectet.ae2things.item.DISKDrive": {
+      "actual": "io.github.projectet.ae2things.item.DISKDrive",
+      "how": "declared",
+      "jar": "AE2-Things-1.4.2-beta.jar"
+     }
+    },
+    "i": 1,
+    "jars": [
+     "AE2-Things-1.4.2-beta.jar"
+    ],
+    "keys": {
+     "Deep Item Storage disK - Storage for dummies": "exact"
+    }
+   }
+  ]
+ },
  "allthetweaks.json": {
   "blocks": [
    {
@@ -9160,6 +9180,271 @@
      "Shift + Right-click air: clear corners": "exact",
      "Shift + Right-click block: set corner": "exact",
      "Shift + Right-click opposite corners of the ritual area": "exact"
+    }
+   }
+  ]
+ },
+ "notenoughwands_hardcode.json": {
+  "blocks": [
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.wands.Items.GenericWand": {
+      "actual": "romelo333.notenoughwands.modules.wands.Items.GenericWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 1,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     ") to ": "exact",
+     "Energy: ": "substring",
+     "It is illegal to take this block": "exact",
+     "Mode key (": "exact",
+     "Not enough energy to use this wand!": "exact",
+     "Not enough experience!": "exact",
+     "Sub-mode key (": "exact",
+     "This block is protected. You cannot take it!": "exact",
+     "This block is to hard to take!": "exact",
+     "This wand can no longer be used!": "exact",
+     "You are not allowed to take this block!": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.protectionwand.items.ProtectionWand": {
+      "actual": "romelo333.notenoughwands.modules.protectionwand.items.ProtectionWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 2,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     " mode": "substring",
+     " protected blocks": "substring",
+     "Cleared ": "substring",
+     "Id: ": "substring",
+     "Master wand": "substring",
+     "Mode: ": "substring",
+     "Number of protected blocks: ": "substring",
+     "Right click to protect or unprotect a block.": "exact",
+     "Switched to ": "substring",
+     "switch mode": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.buildingwands.items.BuildingWand": {
+      "actual": "romelo333.notenoughwands.modules.buildingwands.items.BuildingWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 3,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     " mode": "substring",
+     "Nothing to undo!": "exact",
+     "Select at least one block of the area you want to undo!": "exact",
+     "Switched to ": "substring",
+     "You don't have the right block": "exact",
+     "change orientation": "exact",
+     "switch mode": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.buildingwands.items.DisplacementWand": {
+      "actual": "romelo333.notenoughwands.modules.buildingwands.items.DisplacementWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 4,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     " mode": "substring",
+     "Switched to ": "substring",
+     "switch mode": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.buildingwands.items.SwappingWand": {
+      "actual": "romelo333.notenoughwands.modules.buildingwands.items.SwappingWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 5,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     " mode": "substring",
+     "First select a block by sneaking": "exact",
+     "It is illegal to swap this block": "exact",
+     "No selected block": "exact",
+     "Selected block: ": "exact",
+     "Switched to ": "substring",
+     "Switched to swapping with block in offhand": "exact",
+     "Switched to swapping with selected block": "exact",
+     "The hardness of this blocks differs too much to swap!": "exact",
+     "The item in your offhand cannot be placed!": "exact",
+     "This block cannot be swapped!": "exact",
+     "This block is protected. You cannot replace it!": "exact",
+     "Will swap with block in offhand": "exact",
+     "You cannot select this block!": "exact",
+     "You don't have the right block": "exact",
+     "You need to hold a block in your offhand!": "exact",
+     "switch mode": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.buildingwands.items.MovingWand": {
+      "actual": "romelo333.notenoughwands.modules.buildingwands.items.MovingWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 6,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     "Something is in the way!": "exact",
+     "Wand is empty": "exact",
+     "You cannot select this block!": "exact",
+     "You took: ": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.wands.Items.AccelerationWand": {
+      "actual": "romelo333.notenoughwands.modules.wands.Items.AccelerationWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 7,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     " mode": "substring",
+     "Switched to ": "substring",
+     "Usage in a machine has been disabled in config!": "substring",
+     "Usage in a machine will be less effective!": "substring",
+     "Usage in a machine will cost more!": "substring",
+     "change speed": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.wands.Items.CapturingWand": {
+      "actual": "romelo333.notenoughwands.modules.wands.Items.CapturingWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 8,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     "Captured mob: ": "substring",
+     "I don't think that player would appreciate being captured!": "exact",
+     "It is illegal to take this entity": "exact",
+     "It is not possible to capture hostile mobs with this wand!": "exact",
+     "It is not possible to capture passive mobs with this wand!": "exact",
+     "Please select a living entity!": "exact",
+     "Something went wrong trying to spawn creature!": "exact",
+     "There is already a mob in this wand!": "exact",
+     "There is no mob captured in this wand!": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.wands.Items.FreezingWand": {
+      "actual": "romelo333.notenoughwands.modules.wands.Items.FreezingWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 9,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     "It is not possible to freeze hostile mobs with this wand!": "exact",
+     "It is not possible to freeze passive mobs with this wand!": "exact",
+     "Please select a living entity!": "exact",
+     "Right click on creature to freeze creature.": "exact",
+     "You cannot use this on players!": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.wands.Items.PotionWand": {
+      "actual": "romelo333.notenoughwands.modules.wands.Items.PotionWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 10,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     "It is not possible to add effects to hostile mobs with this wand!": "exact",
+     "It is not possible to add effects to passive mobs with this wand!": "exact",
+     "Left click on creature to apply effect": "exact",
+     "Please select a living entity!": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.protectionwand.ProtectedBlocks": {
+      "actual": "romelo333.notenoughwands.modules.protectionwand.ProtectedBlocks",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 11,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     "Maximum number of protected blocks reached!": "exact",
+     "This block is already protected!": "exact",
+     "This block is not protected!": "exact",
+     "You have no permission to unprotect this block!": "exact"
+    }
+   },
+   {
+    "classes": {
+     "romelo333.notenoughwands.modules.wands.Items.TeleportationWand": {
+      "actual": "romelo333.notenoughwands.modules.wands.Items.TeleportationWand",
+      "how": "declared",
+      "jar": "notenoughwands-1.21-7.0.4.jar"
+     }
+    },
+    "i": 12,
+    "jars": [
+     "notenoughwands-1.21-7.0.4.jar"
+    ],
+    "keys": {
+     "You will suffocate if you teleport there!": "exact"
     }
    }
   ]
