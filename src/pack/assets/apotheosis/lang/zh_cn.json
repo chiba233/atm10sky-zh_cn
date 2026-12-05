@@ -431,7 +431,7 @@
   "item.apotheosis.sigil_of_unnaming": "除名符石",
   "item.apotheosis.sigil_of_unnaming.desc": "从物品中移除词缀名称",
   "item.apotheosis.sigil_of_malice": "恶意符石",
-  "item.apotheosis.sigil_of_malice.desc": "将恶意之触施加于词缀物品",
+  "item.apotheosis.sigil_of_malice.desc": "过度充能一个词缀并重置另一个",
   "item.apotheosis.sigil_of_supremacy": "至高符石",
   "item.apotheosis.sigil_of_supremacy.desc": "对词缀物品上的每个词缀进行过度充能",
   "item.apotheosis.iron_upgrade_smithing_template": "锻造模板",
