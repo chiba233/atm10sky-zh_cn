@@ -45,5 +45,16 @@
  "tooltip.exmachinis.sieve1": "RF能量驱动的自动筛子",
  "tooltip.exmachinis.stackSize": "升级数量：%s",
  "tooltip.exmachinis.upgradeSlot": "升级槽",
- "tooltip.exmachinis.workBar": "工作进度："
+ "tooltip.exmachinis.workBar": "工作进度：",
+ "block.exmachinis.item_buffer": "物品缓冲器",
+ "exmachinis.int.jei.category.flux_sieve": "通量筛子将从内部库存中取出物品，\n并输出至下方容器中。\n\n添加升级可以增加可以一次处理物品的数量。\n\n筛网可以在铁砧上附魔时运来增加掉落几率。\n\n可以提供红石信号禁用。\n\n输出面可以通过手持Ex Nihilo的任意锤Shift+右击调整。\n",
+ "exmachinis.int.jei.category.item_buffer": "物品缓冲器将从内部库存中取出物品，\n并移入下方容器中。\n\n每个周期会尝试移动库存中的全部物品。\n\n添加升级可以加快周期速度。\n\n不需要能量。\n\n添加比较器升级可以向特定方向输出红石信号。\n可以用它来关闭其他机器。\n\n可以提供红石信号禁用。\n\n输出面可以通过手持Ex Nihilo的任意锤Shift+右击调整。\n",
+ "item.exmachinis.comparator_upgrade": "比较器升级",
+ "tooltip.exmachinis.comparatorDirection": "方向：%s",
+ "tooltip.exmachinis.comparatorSetDirection1": "潜行并右击方块，",
+ "tooltip.exmachinis.comparatorSetDirection2": "可将红石信号的输出方向",
+ "tooltip.exmachinis.comparatorSetDirection3": "设为所点击的那一面。",
+ "tooltip.exmachinis.comparatorSlot": "比较器槽",
+ "tooltip.exmachinis.fluxBar": "RF：",
+ "tooltip.exmachinis.workData": "%d/%dticks"
 }
